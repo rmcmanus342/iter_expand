@@ -1,0 +1,11 @@
+[package]
+name = "iter_expand_macro"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+iter_expand_core = { path = "iter_expand_core/" }

@@ -1,0 +1,15 @@
+[package]
+name = "iter_expand"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "2"
+members = [
+    ".",
+    "iter_expand_macro",
+    "iter_expand_macro/iter_expand_core",
+]
+
+[dependencies]
+iter_expand_macro = { path = "iter_expand_macro/" }
